@@ -1,4 +1,5 @@
-
+## version
+base 4fc7a9417de0f16fe2ade8d774e46413d62a38ba
 
 ## insatll depends
 download and install [openssl](https://slproweb.com/products/Win32OpenSSL.html)
